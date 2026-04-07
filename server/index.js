@@ -11,11 +11,9 @@ import chatRouter from "./router/chat.js";
 // frontend ports to allow
 app.use(
   cors({
-    origin: 
-      "https://enteract-video.vercel.app",
-    
+    origin: ["http://localhost:5173"],
     credentials: true,
-  })
+  }),
 );
 
 // stream router
